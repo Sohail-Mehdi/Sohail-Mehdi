@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="./assets/github-live-cover.webp" alt="Muhammad Sohail — Web and Software Developer" width="100%" />
-
 # Muhammad Sohail
 
 ### Web & Software Developer
 
-**Business websites · Online stores · MVPs · Automation · CRM systems**
+**Business websites · Online stores · MVPs · CRM systems**
 
 📍 Dera Ghazi Khan, Punjab, Pakistan
 
@@ -18,27 +16,26 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
-I am a web and software developer and a **Final Year BS Computer Science student**, based in Dera Ghazi Khan, Punjab, Pakistan. I build practical digital products for businesses — from polished websites and online stores to custom software, automation, and CRM systems that simplify everyday operations.
+I am a web and software developer and a **Final Year BS Computer Science student**, based in Dera Ghazi Khan, Punjab, Pakistan. I build practical digital products for businesses — from polished websites and online stores to custom software and CRM systems that simplify everyday operations.
 
 My focus is clean, maintainable code, clear communication, and software that solves a real business problem.
 
 - 🌐 Portfolio: **[muhammadsohail.dev](https://muhammadsohail.dev/)**
-- 💼 Open to web development, software, and automation projects
+- 💼 Open to web development and software projects
 - 🎓 Final Year BS Computer Science student
 
-## 🚀 What I Build
+## What I Build
 
 | Area | What I deliver |
 | --- | --- |
 | **Business Websites** | Fast, responsive, professional websites that present a business clearly |
 | **Online Stores** | E-commerce experiences with product, order, and payment workflows |
 | **MVPs** | Focused first versions that turn an idea into a usable product |
-| **Automation** | Tools and workflows that reduce repetitive manual work |
 | **CRM & Business Systems** | Custom dashboards and systems for customers, inventory, attendance, and operations |
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -61,16 +58,16 @@ My focus is clean, maintainable code, clear communication, and software that sol
 
 **Also working with:** Livewire · Inertia.js · REST APIs · SaaS architecture · Role-based access control
 
-## 💼 Featured Work
+## Featured Work
 
 - **[ERP CRM](https://github.com/Sohail-Mehdi/ERP-CRM)** — A business management system covering CRM, inventory, and operations.
 - **[Restaurant ERP SaaS](https://github.com/Sohail-Mehdi/Restaurant-ERP-SaaS)** — A multi-tenant restaurant management platform built with Laravel.
 - **[E-Commerce Platform](https://github.com/Sohail-Mehdi/E-Commerce-Platform)** — A full-featured online store with cart, checkout, and order management.
 - **[Attendance Management System](https://github.com/Sohail-Mehdi/Attendance-Management-System)** — A role-based attendance and reporting system for institutions.
 
-## 🤝 Let's Work Together
+## Let's Work Together
 
-Have a website, online store, MVP, automation, or CRM system in mind?
+Have a website, online store, MVP, or CRM system in mind?
 
 <div align="center">
 
